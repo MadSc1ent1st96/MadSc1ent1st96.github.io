@@ -67,11 +67,6 @@ ninja.data = [{
           description: "A computational micromagnetic study of hysteresis behavior using Ubermag and OOMMF",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Hysteresis_Study/";
-            },},{id: "projects-gpu-programming-using-openacc",
-          title: 'GPU Programming Using OpenACC',
-          description: "GPU acceleration of computational physics benchmarks and a 2D GRHD Fortran code using OpenACC",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/OpenACC_GRHD/";
             },},{id: "projects-stellar-atlas",
           title: 'Stellar Atlas',
           description: "A comprehensive digital atlas of stellar evolution using MESA simulations",
