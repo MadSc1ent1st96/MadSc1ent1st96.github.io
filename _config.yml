@@ -193,6 +193,7 @@ exclude:
   - readme_preview/
   - vendor
   - _pages/blog.md
+  - _projects/OpenACC_GRHD.md
 keep_files:
   - CNAME
   - .nojekyll

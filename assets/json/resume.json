@@ -91,7 +91,6 @@
       "summary": "Supervisor: <a href=\"https://www.iiserkol.ac.in/~sgarain/\" target=\"_blank\" rel=\"noopener noreferrer\">Dr. Sudip K. Garain</a> (IISER Kolkata). Accelerated Fortran computational physics codes using OpenACC, starting with 2D heat-diffusion and RK4 particle benchmarks before porting a 2D General Relativistic Hydrodynamics (GRHD) code to GPU. Profiled with NVIDIA Nsight, achieving up to 16× speedup over CPU execution on a 512 × 512 grid.",
       "startDate": "2026-08",
       "endDate": "2026-12",
-      "url": "https://madsc1ent1st96.github.io/projects/OpenACC_GRHD/",
       "technologies": [
         "Fortran",
         "OpenACC",
