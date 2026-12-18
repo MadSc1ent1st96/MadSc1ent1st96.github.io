@@ -635,13 +635,12 @@ jekyll_get_json:
 
 jsonresume:
   - basics
-  - profiles
-  - interests
   - education
-  - research
+  - interests
   - publications
+  - research
   - projects
-  - positions
-  - awards
-  - workshops
   - skills
+  - positions
+  - workshops
+  - awards

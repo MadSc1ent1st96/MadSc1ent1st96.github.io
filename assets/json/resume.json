@@ -45,93 +45,26 @@
   "education": [
     {
       "institution": "Indian Institute of Science Education and Research (IISER) Kolkata",
-      "area": "Physics",
+      "area": "Physical Sciences",
       "studyType": "BS-MS",
-      "startDate": "2023",
-      "endDate": "2028 (Exp.)",
-      "score": "CGPA: 7.28 / 10",
-      "courses": [
-        "Mechanics I & II",
-        "Electricity and Magnetism",
-        "Waves and Optics",
-        "Basic Quantum Mechanics",
-        "Thermal Physics",
-        "Classical Mechanics",
-        "Quantum Mechanics",
-        "Mathematical Methods",
-        "Linear Algebra",
-        "Probability and Statistics",
-        "Analysis I",
-        "Introduction to Computation",
-        "Introduction to Computer Programming",
-        "Physics Laboratory I–IV",
-        "Nuclear Physics Laboratory"
-      ]
+      "startDate": "2023-08",
+      "endDate": "2028-05 (Exp.)",
+      "score": "CGPA: 7.28 / 10.0"
     },
     {
-      "institution": "Alpha Junior College Of Science and Commerce, Vileparle, Mumbai",
-      "studyType": "HSC (Class 12)",
+      "institution": "Alpha Junior College of Science and Commerce, Vileparle, Mumbai",
+      "studyType": "Class 12, HSC (Maharashtra Board)",
       "startDate": "2021",
       "endDate": "2023",
       "score": "77.67%"
     },
     {
       "institution": "St. Francis De Sales School, Nallasopara, Mumbai",
-      "studyType": "SSC (Class 10)",
+      "studyType": "Class 10, SSC (Maharashtra Board)",
       "startDate": "2008",
       "endDate": "2021",
       "score": "89.60%"
     }
-  ],
-
-  "research": [
-    {
-      "name": "Stellar Evolution and Gaia Black-Hole Progenitors",
-      "summary": "Ongoing remote research project computing and analyzing single- and binary-star MESA models of massive stars (radial expansion, mass loss, tidal synchronization, and the Darwin instability) to study evolutionary pathways to dormant black holes detected by Gaia, in collaboration with <a href=\"https://alejandrovignagomez.com\" target=\"_blank\" rel=\"noopener noreferrer\">Dr. Alejandro Vigna-Gómez</a> and Dr. David Ramón Aguilera-Dena.",
-      "startDate": "2026-01",
-      "endDate": "Present",
-      "technologies": [
-        "MESA",
-        "Python",
-        "NumPy",
-        "mesa_reader",
-        "matplotlib"
-      ]
-    },
-    {
-      "name": "GPU Programming Using OpenACC",
-      "summary": "Supervised by Dr. Sudip K. Garain (IISER Kolkata). Accelerated Fortran computational physics codes (2D heat-diffusion and RK4 particle benchmarks) and ported a 2D General Relativistic Hydrodynamics (GRHD) code to GPU using OpenACC, achieving up to 16× speedup (15.98×) on a 512 × 512 grid.",
-      "startDate": "2026-08",
-      "endDate": "2026-12",
-      "url": "https://madsc1ent1st96.github.io/projects/OpenACC_GRHD/",
-      "technologies": [
-        "Fortran",
-        "OpenACC",
-        "NVIDIA Nsight",
-        "Score-P",
-        "CUBE"
-      ]
-    },
-    {
-      "name": "Stellar Evolution Atlas",
-      "summary": "Independent research project computing a grid of 2300+ stellar evolution models using MESA across stellar masses from 0–100M and varying metallicities. Analyzed HR diagram evolution, stellar lifetimes, and temperature–density tracks. Results presented through an interactive Stellar Evolution Atlas website with an open dataset of stellar models.",
-      "startDate": "2025-05",
-      "endDate": "2025-07",
-      "url": "https://stellar-atlas.vercel.app",
-      "url_SAD": "https://zenodo.org/records/16727759",
-      "highlights": [
-      ],
-      "technologies": [
-        "MESA",
-        "Python",
-        "mesa_reader",
-        "NumPy",
-        "matplotlib",
-        "Bash",
-        "FFmpeg"
-      ]
-    }
-    
   ],
 
   "publications": [
@@ -144,17 +77,57 @@
     }
   ],
 
-  "projects": [
+  "research": [
     {
-      "name": "Micromagnetic Simulation of Hysteresis Loops",
-      "summary": "Simulated magnetization dynamics using Ubermag (Python interface to OOMMF) to study the effect of exchange energy variations on hysteresis loop behavior in cubic magnetic systems.",
+      "name": "Stellar Evolution and Gaia Black-Hole Progenitors",
+      "summary": "In collaboration with <a href=\"https://alejandrovignagomez.com\" target=\"_blank\" rel=\"noopener noreferrer\">Dr. Alejandro Vigna-Gómez</a> and Dr. David Ramón Aguilera-Dena. Computing and analyzing single- and binary-star MESA models of massive stars across multiple metallicities to investigate the evolutionary pathways leading to the formation of dormant black holes detected by Gaia, focusing on radial expansion, mass loss, tidal synchronization, and the Darwin instability at the onset of Roche-lobe overflow.",
+      "startDate": "2026-01",
+      "endDate": "Present",
+      "technologies": [
+        "MESA",
+        "Python"
+      ]
+    },
+    {
+      "name": "GPU Programming Using OpenACC",
+      "summary": "Supervisor: Dr. Sudip K. Garain (IISER Kolkata). Accelerated Fortran computational physics codes using OpenACC, starting with 2D heat-diffusion and RK4 particle benchmarks before porting a 2D General Relativistic Hydrodynamics (GRHD) code to GPU. Profiled with NVIDIA Nsight, achieving up to 16× speedup over CPU execution on a 512 × 512 grid.",
+      "startDate": "2026-08",
+      "endDate": "2026-12",
+      "url": "https://madsc1ent1st96.github.io/projects/OpenACC_GRHD/",
+      "technologies": [
+        "Fortran",
+        "OpenACC",
+        "NVIDIA Nsight",
+        "Score-P",
+        "CUBE"
+      ]
+    },
+    {
+      "name": "A Study on Hysteresis Loops",
+      "summary": "Supervisor: <a href=\"https://bheemalingam.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Dr. Bheemalingam Chittari</a> (IISER Kolkata). Simulated magnetization dynamics using Ubermag (Python–OOMMF interface) to study the effect of exchange energy variations on hysteresis loop area in cubic magnetic systems, and explored correlations between exchange constants and magnetic domain response curves.",
       "startDate": "2024-03",
       "endDate": "2024-11",
+      "url": "https://madsc1ent1st96.github.io/projects/Hysteresis_Study/",
       "technologies": [
         "Python",
         "Ubermag",
-        "OOMMF",
-        "matplotlib"
+        "OOMMF"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Modeling Stellar Structure and Evolution (Stellar Evolution Atlas)",
+      "summary": "Independent project simulating a grid of over 2,300 MESA stellar models across mass and metallicity, analyzing HR diagrams and temperature–density tracks, and presenting results through an interactive web atlas with an open dataset on Zenodo (DOI: 10.5281/zenodo.16727759).",
+      "startDate": "2025-05",
+      "endDate": "2025-07",
+      "url": "https://stellar-atlas.vercel.app",
+      "technologies": [
+        "MESA",
+        "Python",
+        "Bash",
+        "FFmpeg"
       ]
     }
   ],
@@ -169,11 +142,11 @@
       "url": "https://drive.google.com/drive/folders/1e8KVt4jCCRtpWMg5Ix2mfSMd7x5xBEeQ?usp=sharing"
     },
     {
-      "organization": "Gaming Club, IISER Kolkata",
-      "position": "Convener",
-      "startDate": "2024",
-      "endDate": "2025",
-      "summary": "Led club activities and organized campus gaming events."
+      "organization": "Inquivesta XI, IISER Kolkata",
+      "position": "Event Organizer – Esports (Headshot)",
+      "startDate": "2025-02",
+      "endDate": "2025-02",
+      "summary": "Organized and managed esports competition during the institute festival."
     },
     {
       "organization": "Student Monitored Canteen (SMC), IISER Kolkata",
@@ -183,27 +156,18 @@
       "summary": "Handled budgeting and administrative responsibilities."
     },
     {
-      "organization": "Inquivesta XI, IISER Kolkata",
-      "position": "Event Organizer – Esports (Headshot)",
+      "organization": "Gaming Club, IISER Kolkata",
+      "position": "Convener",
       "startDate": "2024",
       "endDate": "2025",
-      "summary": "Organized and managed esports competition during the institute festival."
-    }
-  ],
-
-  "awards": [
-    {
-      "title": "Top Team",
-      "date": "2024–2025",
-      "awarder": "IISER Kolkata Internal Hackathon",
-      "summary": "Selected as a top team in the institute hackathon for two consecutive years."
+      "summary": "Led club activities and organized campus gaming events."
     }
   ],
 
   "workshops": [
     {
       "title": "AI and ROS for Robotics: Theory and Practice",
-      "issuer": "IIITDM Kancheepuram",
+      "issuer": "IIITDM Kancheepuram, Chennai",
       "date": "2023-12"
     },
     {
@@ -213,53 +177,56 @@
     }
   ],
 
+  "awards": [
+    {
+      "title": "Top Team",
+      "date": "2024, 2025",
+      "awarder": "IISER Kolkata Internal Hackathon",
+      "summary": "Selected as a top team in the institute hackathon for two consecutive years."
+    }
+  ],
+
   "skills": [
     {
-      "name": "Scientific Computing",
+      "name": "Programming",
       "keywords": [
-        "Python (NumPy, pandas, matplotlib)",
+        "Python",
         "Fortran",
-        "OpenACC",
-        "NVIDIA Nsight / Score-P / CUBE",
-        "Bash",
+        "Bash"
+      ]
+    },
+    {
+      "name": "Additional",
+      "keywords": [
         "C",
         "C++"
       ]
     },
     {
-      "name": "Astrophysical Simulation",
+      "name": "Astrophysics",
       "keywords": [
-        "MESA",
-        "mesa_reader",
-        "Stellar evolution model grids"
+        "MESA"
       ]
     },
     {
-      "name": "Data Analysis & Visualization",
+      "name": "GPU Computing & Profiling",
       "keywords": [
-        "matplotlib",
-        "Gnuplot",
-        "OriginLab"
+        "OpenACC",
+        "NVIDIA Nsight",
+        "Score-P",
+        "CUBE"
       ]
     },
     {
-      "name": "Scientific Workflow",
+      "name": "Tools",
       "keywords": [
         "Git",
         "Linux",
         "VS Code",
         "LaTeX",
-        "Typst"
-      ]
-    },
-    {
-      "name": "Web Visualization",
-      "keywords": [
-        "Next.js",
-        "Tailwind CSS",
-        "Streamlit",
-        "THREE.js",
-        "Framer Motion"
+        "Typst",
+        "FFmpeg",
+        "Ubermag"
       ]
     }
   ]
