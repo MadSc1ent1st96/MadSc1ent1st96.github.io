@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-publications",
           title: "Publications",
-          description: "Publications in reversed chronological order.",
+          description: "Publications in reversed chronological order. Also available on ORCID and Google Scholar.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
