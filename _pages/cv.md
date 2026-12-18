@@ -5,7 +5,6 @@ title: CV
 nav: true
 nav_order: 3
 cv_pdf: AniketCV.pdf # you can also use external links here
-description: This is my CV.
 toc:
   sidebar: left
 ---
