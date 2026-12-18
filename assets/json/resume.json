@@ -36,8 +36,7 @@
         "Compact Object Formation",
         "Computational Astrophysics",
         "Numerical Simulations",
-        "GPU Acceleration (OpenACC)",
-        "AI & Machine Learning"
+        "GPU Acceleration (OpenACC)"
       ]
     }
   ],
@@ -47,8 +46,8 @@
       "institution": "Indian Institute of Science Education and Research (IISER) Kolkata",
       "area": "Physical Sciences",
       "studyType": "BS-MS",
-      "startDate": "2023-08",
-      "endDate": "2028-05 (Exp.)",
+      "startDate": "2023",
+      "endDate": "2028 (Exp.)",
       "score": "CGPA: 7.28 / 10.0"
     },
     {
@@ -90,7 +89,7 @@
     },
     {
       "name": "GPU Programming Using OpenACC",
-      "summary": "Supervisor: Dr. Sudip K. Garain (IISER Kolkata). Accelerated Fortran computational physics codes using OpenACC, starting with 2D heat-diffusion and RK4 particle benchmarks before porting a 2D General Relativistic Hydrodynamics (GRHD) code to GPU. Profiled with NVIDIA Nsight, achieving up to 16× speedup over CPU execution on a 512 × 512 grid.",
+      "summary": "Supervisor: <a href=\"https://www.iiserkol.ac.in/~sgarain/\" target=\"_blank\" rel=\"noopener noreferrer\">Dr. Sudip K. Garain</a> (IISER Kolkata). Accelerated Fortran computational physics codes using OpenACC, starting with 2D heat-diffusion and RK4 particle benchmarks before porting a 2D General Relativistic Hydrodynamics (GRHD) code to GPU. Profiled with NVIDIA Nsight, achieving up to 16× speedup over CPU execution on a 512 × 512 grid.",
       "startDate": "2026-08",
       "endDate": "2026-12",
       "url": "https://madsc1ent1st96.github.io/projects/OpenACC_GRHD/",
@@ -144,9 +143,10 @@
     {
       "organization": "Inquivesta XI, IISER Kolkata",
       "position": "Event Organizer – Esports (Headshot)",
-      "startDate": "2025-02",
-      "endDate": "2025-02",
-      "summary": "Organized and managed esports competition during the institute festival."
+      "startDate": "Feb 2025",
+      "endDate": "Feb 2025",
+      "summary": "Organized and managed esports competition during the institute festival.",
+      "url": "https://drive.google.com/drive/folders/1usTAU_IZX4KCdSz5gP1e-2vEjeAhApG7"
     },
     {
       "organization": "Student Monitored Canteen (SMC), IISER Kolkata",
@@ -182,7 +182,8 @@
       "title": "Top Team",
       "date": "2024, 2025",
       "awarder": "IISER Kolkata Internal Hackathon",
-      "summary": "Selected as a top team in the institute hackathon for two consecutive years."
+      "summary": "Selected as a top team in the institute hackathon for two consecutive years.",
+      "url": "https://drive.google.com/file/d/1eszjLT7RCrnAFwzqqlAeVNBaHFDnQrcm/view"
     }
   ],
 

@@ -4,7 +4,11 @@
       <div class="row">
         <div class="col-xs-2 col-sm-2 col-md-2 text-center date-column">
           <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">
-            {{- content.startDate }}–{{ content.endDate -}}
+            {%- if content.startDate == content.endDate or content.endDate == nil or content.endDate == '' -%}
+              {{- content.startDate -}}
+            {%- else -%}
+              {{- content.startDate }}–{{ content.endDate -}}
+            {%- endif -%}
           </span>
         </div>
         <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
@@ -12,8 +16,8 @@
           <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ content.organization }}</h6>
           <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ content.summary }}</h6>
           {% if content.url %}
-          <p class="ml-1 ml-md-4"> <strong>Media: </strong>
-            <a href="{{ content.url }}" target="_blank">{{ content.url }}</a>
+          <p class="ml-1 ml-md-4">
+            <a href="{{ content.url }}" target="_blank" rel="noopener noreferrer"><strong>Media</strong></a>
           </p>
           {% endif %}
         </div>
