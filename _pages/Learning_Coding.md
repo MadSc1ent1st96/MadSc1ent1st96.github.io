@@ -4,7 +4,7 @@ title: Learning Coding
 permalink: /Learning_Coding/
 description: A Collection of codes I wrote when learning to code and also the source from where I learned.
 nav: true
-nav_order: 3
+nav_order: 4
 horizontal: false
 toc: true
 ---
@@ -23,13 +23,6 @@ It's a solid, college-style playlist that builds C++ concepts from the ground up
 
 The code I wrote while learning C++ is available on [GitHub](https://github.com/MadSc1ent1st96/Learning-C-plus-plus).  
 Although my solutions follow the playlist closely, I’ve added my own structure, and working through them helped solidify my understanding.
-
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
-  <iframe src="https://www.youtube.com/embed/videoseries?si=FVimYizPpAqWqE_N&amp;list=PLu0W_9lII9agpFUAlPFe_VNSlXW5uE0YL" title="YouTube video player" 
-          frameborder="0" allowfullscreen
-          style="position: absolute; top:0; left: 0; width: 100%; height: 100%;">
-  </iframe>
-</div>
 
 ---
 

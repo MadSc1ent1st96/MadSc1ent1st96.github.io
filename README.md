@@ -26,6 +26,8 @@ I’m a Physics major at [IISER Kolkata](https://www.iiserkol.ac.in/), currently
 ## 🌐 Find Me Online
 
 - **Website/CV:** [madsc1ent1st96.github.io](https://madsc1ent1st96.github.io/)
+- **ORCID:** [0009-0007-1998-6227](https://orcid.org/0009-0007-1998-6227)
+- **Google Scholar:** [Google Scholar Profile](https://scholar.google.com/citations?user=wpmCbUgAAAAJ&hl=en)
 - **Instagram:** [@aniket_mishra_1009](https://www.instagram.com/aniket_mishra_1009/)
 
 ---
@@ -34,7 +36,6 @@ I’m a Physics major at [IISER Kolkata](https://www.iiserkol.ac.in/), currently
 
 - **Email (IISER):** mas23ms096@iiserkol.ac.in
 - **Email (Personal):** aniket.mishra200510@gmail.com
-- **Phone:** +91 9766640165
 
 ---
 

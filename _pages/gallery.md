@@ -3,7 +3,7 @@ layout: page
 title: Gallery
 permalink: /gallery/
 nav: true
-nav_order: 5
+nav_order: 6
 ---
 
 <p class="gallery-intro">

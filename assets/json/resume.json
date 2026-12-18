@@ -4,7 +4,6 @@
     "label": "Stellar Evolution | Binary Stars | Computational Astrophysics",
     "email": "mas23ms096@iiserkol.ac.in",
     "alt_email": "aniket.mishra200510@gmail.com",
-    "phone": "+91 9766640165",
     "url": "https://madsc1ent1st96.github.io",
     "summary": "A normal guy from Mumbai, India. Currently, a Physics major at IISER Kolkata interested in stellar evolution, binary star physics, and computational astrophysics.",
     "location": "Kolkata, West Bengal, India",
@@ -13,6 +12,16 @@
         "network": "GitHub",
         "username": "MadSc1ent1st96",
         "url": "https://github.com/MadSc1ent1st96"
+      },
+      {
+        "network": "ORCID",
+        "username": "0009-0007-1998-6227",
+        "url": "https://orcid.org/0009-0007-1998-6227"
+      },
+      {
+        "network": "Google Scholar",
+        "username": "wpmCbUgAAAAJ",
+        "url": "https://scholar.google.com/citations?user=wpmCbUgAAAAJ&hl=en"
       }
     ]
   },
@@ -26,7 +35,9 @@
         "Massive Stars",
         "Compact Object Formation",
         "Computational Astrophysics",
-        "Numerical Simulations"
+        "Numerical Simulations",
+        "GPU Acceleration (OpenACC)",
+        "AI & Machine Learning"
       ]
     }
   ],
@@ -38,7 +49,7 @@
       "studyType": "BS-MS",
       "startDate": "2023",
       "endDate": "2028 (Exp.)",
-      "score": "CGPA (5 out of 10 semesters): 7.27 / 10",
+      "score": "CGPA: 7.28 / 10",
       "courses": [
         "Mechanics I & II",
         "Electricity and Magnetism",
@@ -75,8 +86,8 @@
 
   "research": [
     {
-      "name": "Remote Research Project",
-      "summary": "Ongoing remote research project exploring binary evolution physics and stability criteria in massive star systems using stellar evolution models, in discussion with <a href=\"https://alejandrovignagomez.com\" target=\"_blank\" rel=\"noopener noreferrer\">Dr. Alejandro Vigna-Gómez</a>.",
+      "name": "Stellar Evolution and Gaia Black-Hole Progenitors",
+      "summary": "Ongoing remote research project computing and analyzing single- and binary-star MESA models of massive stars (radial expansion, mass loss, tidal synchronization, and the Darwin instability) to study evolutionary pathways to dormant black holes detected by Gaia, in collaboration with <a href=\"https://alejandrovignagomez.com\" target=\"_blank\" rel=\"noopener noreferrer\">Dr. Alejandro Vigna-Gómez</a> and Dr. David Ramón Aguilera-Dena.",
       "startDate": "2026-01",
       "endDate": "Present",
       "technologies": [
@@ -88,8 +99,22 @@
       ]
     },
     {
+      "name": "GPU Programming Using OpenACC",
+      "summary": "Supervised by Dr. Sudip K. Garain (IISER Kolkata). Accelerated Fortran computational physics codes (2D heat-diffusion and RK4 particle benchmarks) and ported a 2D General Relativistic Hydrodynamics (GRHD) code to GPU using OpenACC, achieving up to 16× speedup (15.98×) on a 512 × 512 grid.",
+      "startDate": "2026-08",
+      "endDate": "2026-12",
+      "url": "https://madsc1ent1st96.github.io/projects/OpenACC_GRHD/",
+      "technologies": [
+        "Fortran",
+        "OpenACC",
+        "NVIDIA Nsight",
+        "Score-P",
+        "CUBE"
+      ]
+    },
+    {
       "name": "Stellar Evolution Atlas",
-      "summary": "Independent research project computing a grid of ~2000 stellar evolution models using MESA across stellar masses from 0–100M and varying metallicities. Analyzed HR diagram evolution, stellar lifetimes, and temperature–density tracks. Results presented through an interactive Stellar Evolution Atlas website with an open dataset of stellar models.",
+      "summary": "Independent research project computing a grid of 2300+ stellar evolution models using MESA across stellar masses from 0–100M and varying metallicities. Analyzed HR diagram evolution, stellar lifetimes, and temperature–density tracks. Results presented through an interactive Stellar Evolution Atlas website with an open dataset of stellar models.",
       "startDate": "2025-05",
       "endDate": "2025-07",
       "url": "https://stellar-atlas.vercel.app",
@@ -109,12 +134,13 @@
     
   ],
 
-  "manuscripts": [
+  "publications": [
     {
-      "name": "Sarcasm Detection in Large Language Models",
-      "status": "Manuscript submitted to ACL",
-      "year": "2026",
-      "notes": "Second author"
+      "name": "LLMs in Sarcasm Detection? It's elementary! (Or is it?)",
+      "publisher": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL 2026), Volume 1: Long Papers, pp. 29169–29199",
+      "releaseDate": "2026-07",
+      "url": "https://aclanthology.org/2026.acl-long.1346/",
+      "summary": "Priyanshu Mahato, Aniket Santosh Mishra, and Kripabandhu Ghosh · DOI: 10.18653/v1/2026.acl-long.1346"
     }
   ],
 
@@ -192,9 +218,12 @@
       "name": "Scientific Computing",
       "keywords": [
         "Python (NumPy, pandas, matplotlib)",
+        "Fortran",
+        "OpenACC",
+        "NVIDIA Nsight / Score-P / CUBE",
         "Bash",
-        "C++ (basic)",
-        "Fortran (basic)"
+        "C",
+        "C++"
       ]
     },
     {
@@ -218,7 +247,9 @@
       "keywords": [
         "Git",
         "Linux",
-        "VS Code"
+        "VS Code",
+        "LaTeX",
+        "Typst"
       ]
     },
     {

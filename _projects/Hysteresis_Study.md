@@ -3,7 +3,7 @@ layout: page
 title: Hysteresis Loop Study
 description: A computational micromagnetic study of hysteresis behavior using Ubermag and OOMMF
 img: assets/img/Hysteresis-cube-thumbnail.png
-importance: 2
+importance: 3
 category: work
 ---
 
