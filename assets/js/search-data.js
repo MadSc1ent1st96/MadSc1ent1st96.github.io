@@ -16,6 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/Projects/";
           },
+        },{id: "nav-publications",
+          title: "Publications",
+          description: "Publications in reversed chronological order.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
         },{id: "nav-cv",
           title: "CV",
           description: "This is my CV.",
@@ -60,6 +67,11 @@ ninja.data = [{
           description: "A computational micromagnetic study of hysteresis behavior using Ubermag and OOMMF",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Hysteresis_Study/";
+            },},{id: "projects-gpu-programming-using-openacc",
+          title: 'GPU Programming Using OpenACC',
+          description: "GPU acceleration of computational physics benchmarks and a 2D GRHD Fortran code using OpenACC",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/OpenACC_GRHD/";
             },},{id: "projects-stellar-atlas",
           title: 'Stellar Atlas',
           description: "A comprehensive digital atlas of stellar evolution using MESA simulations",
@@ -85,6 +97,20 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://instagram.com/aniket_mishra_1009", "_blank");
+        },
+      },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0009-0007-1998-6227", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=wpmCbUgAAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
